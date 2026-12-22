@@ -1,8 +1,21 @@
 # Tan Transient Shaper
 
+[Download Tan Transient Shaper](https://github.com/javelinmaxx/J-SONIC-TanTransient/releases/latest) · [Suite](https://github.com/javelinmaxx/J-SONIC-Processor-Suite) · [Build guide](https://github.com/javelinmaxx/J-SONIC-Processor-Suite/blob/master/docs/BUILDING.md)
+
+Build this project in the suite at `projects/Tan`. The parent checkout provides
+JUCE, shared DSP and UI components, and plugin versions. Run build commands from
+the suite root.
+
+```sh
+git clone --recurse-submodules --shallow-submodules --depth 1 https://github.com/javelinmaxx/J-SONIC-Processor-Suite.git
+cd J-SONIC-Processor-Suite
+cmake -S projects/Tan -B build/Tan -DCMAKE_BUILD_TYPE=Release
+cmake --build build/Tan --config Release --target Tan_VST3
+```
+
 Tan is a stereo-linked spectral transient designer for mono and stereo tracks. It reports 512 samples of latency (10.67 ms at 48 kHz). Its external key input accepts mono or stereo. Leave that bus disconnected to trigger from the main input.
 
-![Tan editor](../../docs/ui-refresh/Tan.png)
+![Tan editor](https://raw.githubusercontent.com/javelinmaxx/J-SONIC-Processor-Suite/master/docs/ui-refresh/Tan.png)
 
 ## Transient shape
 
