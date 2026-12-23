@@ -2,7 +2,15 @@
 
 [Download Tan Transient Shaper](https://github.com/javelinmaxx/J-SONIC-TanTransient/releases/latest) · [Suite](https://github.com/javelinmaxx/J-SONIC-Processor-Suite) · [Build guide](https://github.com/javelinmaxx/J-SONIC-Processor-Suite/blob/master/docs/BUILDING.md)
 
-Build this project in the suite at `projects/Tan`. The parent checkout provides
+**Build from this repository** with Git, Python 3.9+, CMake 3.22+ and the
+platform dependencies in the build guide. Run `python3 bootstrap.py` (Windows:
+`py -3 bootstrap.py`). This builds your local source as VST3 and, on macOS, AU.
+It fetches the suite infrastructure without sibling plugins and prints the output
+paths. Use `--suite-ref <commit>` to pin a suite revision or `--configure-only`
+to skip compilation. Rerun after editing sources. The disposable checkout and
+build files live under `build/bootstrap/`.
+
+**Alternatively**, build this project in the suite at `projects/Tan`. The parent checkout provides
 JUCE, shared DSP and UI components, and plugin versions. Run build commands from
 the suite root.
 
